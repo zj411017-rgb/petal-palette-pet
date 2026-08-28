@@ -2,14 +2,14 @@
 
 Petal Palette is a cheerful, tiny painter desktop pet for Codex. She wears a green beret with a little bee, carries a flower brush and paint palette, and includes expressive animation and look-direction frames.
 
-![Petal Palette sprite-sheet preview](assets/contact-sheet.png)
+![Petal Palette sprite-sheet preview](contact-sheet.png)
 
 ## Install
 
 Copy this repository folder to your Codex pets directory:
 
 ```text
-%USERPROFILE%\\.codex\\pets\\petal-palette
+%USERPROFILE%\.codex\pets\petal-palette
 ```
 
 The installed folder must contain these two files directly:
@@ -25,9 +25,9 @@ Then restart or refresh Codex and select **Petal Palette** from the available pe
 
 - `spritesheet.webp` — transparent Codex V2 sprite sheet, 1536 × 2288 px
 - `pet.json` — Codex pet manifest
-- `assets/contact-sheet.png` — animation preview
-- `assets/look-directions.png` — 16-direction look preview
-- `qa/validation.json` — format and transparency validation result
+- `contact-sheet.png` — animation preview
+- `look-directions.png` — 16-direction look preview
+- `validation.json` — format and transparency validation result
 
 ## Animation
 
