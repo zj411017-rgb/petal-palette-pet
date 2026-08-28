@@ -1,0 +1,13 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and local configuration
+.vscode/
+.idea/
+*.code-workspace
+
+# Generated diagnostics and temporary files
+work/
+tmp/
+*.log

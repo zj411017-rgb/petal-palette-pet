@@ -1,0 +1,7 @@
+{
+  "id": "petal-palette",
+  "displayName": "Petal Palette",
+  "description": "A cheerful tiny painter who brightens the desktop with a flower brush and palette.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}
